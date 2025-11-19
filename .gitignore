@@ -1,0 +1,10 @@
+/venv/
+.idea/
+/.env.local
+/tests/.pytest_cache/
+/tests/__pycache__/
+.env
+.venv
+venv/
+files/books.csv
+files/users.json
